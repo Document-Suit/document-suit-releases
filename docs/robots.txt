@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ananth170302005.github.io/document-suit-releases/sitemap.xml
+Sitemap: https://document-suit.github.io/document-suit-releases/sitemap.xml
