@@ -6,6 +6,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://document-suit.github.io/document-suit-releases/about.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://document-suit.github.io/document-suit-releases/contact.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://document-suit.github.io/document-suit-releases/offline-pdf-privacy.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
@@ -38,7 +48,27 @@
   <url>
     <loc>https://document-suit.github.io/document-suit-releases/privacy.html</loc>
     <changefreq>yearly</changefreq>
-    <priority>0.4</priority>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://document-suit.github.io/document-suit-releases/terms.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://document-suit.github.io/document-suit-releases/refund.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://document-suit.github.io/document-suit-releases/cancellation.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://document-suit.github.io/document-suit-releases/delivery.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://document-suit.github.io/document-suit-releases/license.html</loc>
