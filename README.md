@@ -7,6 +7,19 @@
 
 ---
 
+## Upcoming Release: Document Suit v1.2.0 (January 2, 2027)
+
+> **Scheduled Launch:** **January 2, 2027** · Direct downloads below remain on **v1.1.2** until release day.
+
+**What’s arriving in v1.2.0:**
+- **Quick Writer Studio (`Ctrl+6`) & Direct Print Terminal (`Ctrl+P`):** Offline Word-style rich Markdown/TXT editor with 12 document designs, visual table builder, free X/Y image positioning & resize handles, clickable hyperlinks, Word shortcuts, grammar/mistake helper, SQLite drafts, pure-Dart DOCX/PDF export, and physical Direct Print with live preview.
+- **26-Format Image Converter & Exam Photo Prep (`Ctrl+2`):** Expanded from 9 to 26 offline formats (HEIC/AVIF/JXL/JP2 native bridge, QOI, JPEG 4:4:4, PNG Max, Multi-Size ICO/CUR, HDR, Farbfeld, PBM/PPM/PGM/PAM/WBMP), bidirectional SVG (rasterize + pure-Dart vector trace), plus Exam Photo & Signature Prep with portal presets and exact-KB solver.
+- **PDF Utility Suite Upgrades (`Ctrl+3`):** Offline **PDF Compare**, **Sign PDF** (transparent ink extraction, saved signatures & permanent flatten), **Batch Unlock**, and **KYC Watermark** presets.
+- **Offline Calendar (`Ctrl+7`) & Stopwatch / Focus Timer (`Ctrl+8`):** Tamil & English festivals, 6 Tamil seasons, Lunar New Year & Cherry Blossom viewing dates, precision lap stopwatch with CSV export, plus Countdown & Pomodoro modes.
+- **10 Seasonal & Festival Themes + Procedural Lo-Fi Ambience:** Calendar-synced animated backdrops (Winter, Summer, Monsoon, Autumn, Christmas, New Year, Pongal, Diwali, Lunar New Year, Cherry Blossom), distraction-free Empty Theme View, and gapless procedural lo-fi soundscapes.
+
+---
+
 ## Direct Downloads (v1.1.2)
 
 | Platform | Package | Direct Link |

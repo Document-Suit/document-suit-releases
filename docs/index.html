@@ -594,6 +594,55 @@
       .stats-strip { grid-template-columns: repeat(2, 1fr); }
       .hero-actions .btn { width: 100%; }
     }
+      .v120-upcoming-bar {
+      background: linear-gradient(90deg, rgba(59,130,246,0.16), rgba(16,185,129,0.14));
+      border-bottom: 1px solid rgba(96,165,250,0.32);
+      padding: 12px 16px;
+      font-size: 0.9rem;
+    }
+    .v120-upcoming-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 18px;
+    }
+    .v120-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: rgba(59,130,246,0.22);
+      border: 1px solid rgba(96,165,250,0.45);
+      color: #93c5fd;
+      font-weight: 700;
+      font-size: 0.78rem;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+    .v120-copy {
+      flex: 1 1 420px;
+      color: #e2e8f0;
+      line-height: 1.45;
+    }
+    .v120-copy strong { color: #ffffff; }
+    .v120-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .v120-tag {
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: rgba(15,23,42,0.55);
+      border: 1px solid rgba(148,163,184,0.28);
+      color: #cbd5e1;
+      font-size: 0.76rem;
+      font-weight: 600;
+    }
   </style>
 </head>
 <body>
@@ -619,6 +668,20 @@
       </nav>
     </div>
   </header>
+  <section class="v120-upcoming-bar" aria-label="Upcoming v1.2.0 release announcement">
+    <div class="v120-upcoming-inner">
+      <span class="v120-badge">UPCOMING · JAN 2, 2027</span>
+      <div class="v120-copy">
+        <strong>Document Suit v1.2.0</strong> arrives <strong>January 2, 2027</strong> — featuring Quick Writer Studio &amp; Direct Print, 26-format Image Converter + Exam Photo Prep, PDF Compare &amp; Sign, Offline Calendar, Stopwatch/Pomodoro, and 10 seasonal themes with lo-fi ambience.
+      </div>
+      <div class="v120-tags">
+        <span class="v120-tag">Quick Writer</span>
+        <span class="v120-tag">26 Image Formats</span>
+        <span class="v120-tag">PDF Compare &amp; Sign</span>
+        <span class="v120-tag">Calendar &amp; Timer</span>
+      </div>
+    </div>
+  </section>
 
   <main class="wrap">
     <!-- Hero -->
